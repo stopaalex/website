@@ -12,7 +12,8 @@
     "work": "Work",
     "approach": "Approach",
     "about": "About",
-    "contact": "Let’s talk"
+    "contact": "Let’s talk",
+    "smartHome": "Smart home"
   },
   "hero": {
     "eyebrow": "ENGINEERING × COMMUNICATION",
@@ -288,7 +289,12 @@
     "title": "Let’s make\nit make sense.",
     "cta": "Start a conversation",
     "footer": "Thoughtful software. Clearly communicated.",
-    "back": "Back to top"
+    "back": "Back to top",
+    "emailActions": {
+      "copy": "Copy email",
+      "copied": "Email copied",
+      "copyFallback": "Select and copy the email address above."
+    }
   },
   "theme": {
     "accent": "#62784f",
@@ -339,5 +345,61 @@
         "focus": "Application architecture · Internal tools · Technical leadership"
       }
     ]
+  },
+  "smartHome": {
+    "eyebrow": "HOME ASSISTANT / SMART HOME",
+    "title": "A smarter home.\nLess to think about.",
+    "intro": "I bring the same engineering mindset home: setting up Home Assistant, writing code, and building controls that make connected devices easier to live with.",
+    "body": "Want your smart home to feel like one system? I can help with Home Assistant setup, custom controls, and the code that connects the experience. We’ll start with how you use your home, then make the technology fit.",
+    "services": [
+      {
+        "title": "Setup that makes sense",
+        "body": "Help planning and setting up Home Assistant around your home and what you want it to do."
+      },
+      {
+        "title": "Controls made for you",
+        "body": "Clear dashboards and controls that put the things you use within reach."
+      },
+      {
+        "title": "Code behind the comfort",
+        "body": "Custom logic and integrations to bring the experience together, with an explanation you can understand."
+      }
+    ],
+    "cta": "Let’s talk about your home",
+    "subject": "Home Assistant project",
+    "demo": {
+      "eyebrow": "TRY A SIMPLE SCENE",
+      "title": "Your home, in sync.",
+      "note": "Interactive concept — an illustration of the experience, not a connection to a real home.",
+      "roomLabel": "Living room",
+      "lightsLabel": "Lighting",
+      "climateLabel": "Temperature",
+      "scenes": [
+        {
+          "name": "Day time",
+          "description": "Comfortable lighting for the day. TV off.",
+          "light": "70",
+          "temperature": "72",
+          "tv": "off",
+          "blinds": "open"
+        },
+        {
+          "name": "Cinematic",
+          "description": "Lights dimmed. TV on. Time for a movie.",
+          "light": "25",
+          "temperature": "70",
+          "tv": "on",
+          "blinds": "closed"
+        },
+        {
+          "name": "Away",
+          "description": "Lights off while you’re out.",
+          "light": "0",
+          "temperature": "66",
+          "tv": "off",
+          "blinds": "closed"
+        }
+      ]
+    }
   }
 }
