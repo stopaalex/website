@@ -400,6 +400,11 @@
           "blinds": "closed"
         }
       ]
+    },
+    "project": {
+      "label": "Explore my Home Assistant project",
+      "description": "Try interactive dashboards for phones, room tablets, and whole-home views, and see how I approach personalized setups.",
+      "url": "https://stopaalex.github.io/Home-Assistant/"
     }
   }
 }

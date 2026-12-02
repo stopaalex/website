@@ -11,6 +11,7 @@ export default function SmartHome() {
       <p className="eyebrow">{home.eyebrow}</p>
       <h2 id="smart-home-title" className="preserve-lines">{home.title}</h2>
       <p className="smart-home-intro">{home.intro}</p><p>{home.body}</p>
+      <a className="home-project-link" href={home.project.url} target="_blank" rel="noreferrer"><strong>{home.project.label}<span aria-hidden="true">↗</span></strong><span>{home.project.description}</span></a>
       <a className="text-link" href={`mailto:${content.profile.email}?subject=${encodeURIComponent(home.subject)}`}>{home.cta}<span aria-hidden="true">↗</span></a><EmailAddress />
     </div>
     <div className="home-demo reveal" data-tv={scene.tv} data-blinds={scene.blinds} style={{'--room-light':Number(scene.light)/100} as CSSProperties}>
